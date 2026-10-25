@@ -45,7 +45,7 @@ A powerful HTML and Form Builder package for the Laravel Framework. This package
 ## Requirements
 
 - PHP 8.0 or higher
-- Laravel 9.0, 10.0, 11.0, or 12.0
+- Laravel 9.x–13.x
 
 ## Installation
 
@@ -57,28 +57,7 @@ composer require spaanproductions/laravel-form
 
 ### 2. Service Provider Registration
 
-The package will automatically register itself with Laravel using auto-discovery. If you're using Laravel 5.4 or earlier, you'll need to manually register the service provider in your `config/app.php`:
-
-```php
-'providers' => [
-    // ...
-    SpaanProductions\LaravelForm\HtmlServiceProvider::class,
-],
-
-'aliases' => [
-    // ...
-    'Form' => SpaanProductions\LaravelForm\FormFacade::class,
-    'Html' => SpaanProductions\LaravelForm\HtmlFacade::class,
-],
-```
-
-### 3. Publish Configuration (Optional)
-
-The package doesn't require a configuration file by default, but you can publish one if you need to customize settings:
-
-```bash
-php artisan vendor:publish --provider="SpaanProductions\LaravelForm\HtmlServiceProvider"
-```
+The package will automatically register itself with Laravel using auto-discovery.
 
 ## Basic Usage
 

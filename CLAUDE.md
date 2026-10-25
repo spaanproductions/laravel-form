@@ -12,7 +12,7 @@ This is a Laravel package that provides HTML and Form Builder functionality. It'
 ## Requirements
 
 - PHP 8.0+
-- Laravel 9.x, 10.x, 11.x, or 12.x
+- Laravel 9.x–13.x
 
 ## Development Commands
 
@@ -182,8 +182,8 @@ The FormBuilder can be set to consider the current request for default values vi
 ## CI/CD
 
 GitHub Actions workflow (`.github/workflows/main.yml`) tests against:
-- PHP: 8.0, 8.1, 8.2, 8.3
-- Laravel: 9.x, 10.x, 11.x, 12.x
+- PHP: 8.0–8.5
+- Laravel: 9.x–13.x
 - OS: Ubuntu, Windows
 - Stability: prefer-lowest, prefer-stable
 
