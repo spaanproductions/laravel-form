@@ -182,9 +182,9 @@ The FormBuilder can be set to consider the current request for default values vi
 ## CI/CD
 
 GitHub Actions workflow (`.github/workflows/main.yml`) tests against:
-- PHP: 8.0–8.5
-- Laravel: 9.x–13.x
+- PHP: 8.2–8.5
+- Laravel: 12.x–13.x
 - OS: Ubuntu, Windows
 - Stability: prefer-lowest, prefer-stable
 
-Appropriate exclusions are defined for incompatible PHP/Laravel combinations.
+Laravel 13 is excluded on PHP 8.2. Laravel 9–11 (and PHP 8.0–8.1) are still allowed by `composer.json` but no longer tested: Composer 2.11+ blocks their releases because of security advisories, so they cannot be installed in CI.
